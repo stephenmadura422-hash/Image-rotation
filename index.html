@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSIGNMENT INNOVATION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rotating-picture">
+        <img src="picture.jpg" alt="Rotating Image">
+    </div>
+    <audio id="bgMusic" autoplay loop>
+        <source src="Radiohead - Creep.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById("bgMusic");
+        music.volume = 1;
+        music.play().catch(() => {
+            document.addEventListener("click", () => {
+                music.play();
+            }, { once: true });
+        });
+    </script>
+
+</body>
+</html>
